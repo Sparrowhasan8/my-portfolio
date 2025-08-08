@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Abul Hasan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.320.0/dist/umd/lucide.js"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-950 text-gray-300 min-h-screen">
+
+    <nav class="sticky top-0 z-50 bg-gray-900 shadow-lg backdrop-blur-sm bg-opacity-80">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i data-lucide="book-open" class="text-emerald-400" size="32"></i>
+                <h1 class="text-3xl font-bold text-gray-100">My Portfolio</h1>
+            </div>
+            <ul class="hidden md:flex space-x-8 text-lg font-medium">
+                <li><a href="#home" class="hover:text-emerald-400 transition duration-300 flex items-center space-x-2"><i data-lucide="home" size="20"></i><span>Home</span></a></li>
+                <li><a href="#skills" class="hover:text-emerald-400 transition duration-300 flex items-center space-x-2"><i data-lucide="star" size="20"></i><span>Skills</span></a></li>
+                <li><a href="#experience" class="hover:text-emerald-400 transition duration-300 flex items-center space-x-2"><i data-lucide="briefcase" size="20"></i><span>Experience</span></a></li>
+                <li><a href="#projects" class="hover:text-emerald-400 transition duration-300 flex items-center space-x-2"><i data-lucide="code" size="20"></i><span>Projects</span></a></li>
+                <li><a href="#contact" class="hover:text-emerald-400 transition duration-300 flex items-center space-x-2"><i data-lucide="mail" size="20"></i><span>Contact</span></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-4 py-8">
+
+        <section id="home" class="min-h-[calc(100vh-160px)] flex flex-col items-center justify-center text-center p-8">
+            <div class="relative w-48 h-48 rounded-full overflow-hidden mb-6 border-4 border-emerald-400 shadow-xl">
+                <img
+                    src="nweone.jpg"
+                    alt="Abul Hasan"
+                    class="object-cover w-full h-full"
+                />
+            </div>
+            <h2 class="text-5xl md:text-7xl font-extrabold text-gray-100 leading-tight">
+                Hello, I'm <span class="text-emerald-400">Abul Hasan</span>
+            </h2>
+            <p class="mt-4 text-xl md:text-2xl max-w-2xl text-gray-400">
+                Aspiring DevOps Engineer with a passion for cloud infrastructure and automation,
+                actively learning AWS and Azure.
+            </p>
+            <div class="mt-8 flex gap-4">
+                <a href="RESUME_hasan1 1.pdf" class="bg-emerald-500 text-gray-950 font-semibold py-3 px-8 rounded-lg shadow-lg hover:bg-emerald-600 transition-all duration-300">
+                    Download Resume
+                </a>
+                <a href="#contact" class="border-2 border-emerald-500 text-emerald-500 font-semibold py-3 px-8 rounded-lg shadow-lg hover:bg-emerald-500 hover:text-gray-950 transition-all duration-300">
+                    Get In Touch
+                </a>
+            </div>
+        </section>
+
+        <section id="skills" class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-100">My Skills</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg border border-gray-700 hover:border-emerald-400 transition-all duration-300">
+                    <div class="flex items-center justify-center text-emerald-400 mb-4">
+                        <i data-lucide="cloud" size="48"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-center text-gray-100 mb-4">Cloud Infrastructure</h3>
+                    <ul class="space-y-3 text-lg text-gray-400">
+                        <li class="flex items-center space-x-3"><span class="text-emerald-400">•</span> <span>AWS Services (EC2, S3, Lambda, IAM, VPC)</span></li>
+                        <li class="flex items-center space-x-3"><span class="text-emerald-400">•</span> <span>Learning Azure Fundamentals</span></li>
+                    </ul>
+                </div>
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg border border-gray-700 hover:border-emerald-400 transition-all duration-300">
+                    <div class="flex items-center justify-center text-emerald-400 mb-4">
+                        <i data-lucide="git-branch" size="48"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-center text-gray-100 mb-4">DevOps Tools</h3>
+                    <ul class="space-y-3 text-lg text-gray-400">
+                        <li class="flex items-center space-x-3"><span class="text-emerald-400">•</span> <span>Terraform for Infrastructure as Code</span></li>
+                        <li class="flex items-center space-x-3"><span class="text-emerald-400">•</span> <span>Git & GitHub for Version Control</span></li>
+                        <li class="flex items-center space-x-3"><span class="text-emerald-400">•</span> <span>Docker & Kubernetes (Learning)</span></li>
+                    </ul>
+                </div>
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg border border-gray-700 hover:border-emerald-400 transition-all duration-300">
+                    <div class="flex items-center justify-center text-emerald-400 mb-4">
+                        <i data-lucide="code" size="48"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-center text-gray-100 mb-4">Programming & Scripting</h3>
+                    <ul class="space-y-3 text-lg text-gray-400">
+                        <li class="flex items-center space-x-3"><span class="text-emerald-400">•</span> <span>JavaScript</span></li>
+                        <li class="flex items-center space-x-3"><span class="text-emerald-400">•</span> <span>Python</span></li>
+                        <li class="flex items-center space-x-3"><span class="text-emerald-400">•</span> <span>Bash Scripting</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-100">Experience</h2>
+            <div class="relative border-l-4 border-emerald-400 ml-4 pl-8 md:pl-16">
+                <div class="mb-12 relative">
+                    <div class="absolute w-4 h-4 bg-emerald-400 rounded-full -left-10 md:-left-12 top-2"></div>
+                    <h3 class="text-3xl font-bold text-gray-100">D4 Inshight Services</h3>
+                    <p class="text-lg font-medium text-gray-400 mt-2">Internship | May 2024 - Present</p>
+                    <p class="mt-4 text-gray-300 leading-relaxed">
+                        During my internship at D4 Inshight, a service-based company, I gained valuable hands-on experience in a professional environment. I focused on understanding software development life cycles and collaborated with team members on various tasks. My key responsibilities included:
+                    </p>
+                    <ul class="list-disc list-inside mt-4 space-y-2 text-gray-300">
+                        <li>Assisting in the deployment and maintenance of applications.</li>
+                        <li>Learning about different cloud technologies and their applications.</li>
+                        <li>Participating in code reviews and team meetings.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-100">Projects</h2>
+            <div class="grid gap-8">
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg border border-gray-700 hover:border-emerald-400 transition-all duration-300">
+                    <h3 class="text-3xl font-bold text-gray-100 mb-4">Chatbot Application on AWS</h3>
+                    <p class="text-gray-300 mb-4 leading-relaxed">
+                        A personal project focused on deploying a functional chatbot application using a serverless architecture on Amazon Web Services (AWS). This project demonstrates my skills in cloud infrastructure and Infrastructure as Code (IaC).
+                    </p>
+                    <div class="flex flex-wrap items-center gap-2 mb-4">
+                        <span class="bg-emerald-500 text-gray-950 text-sm font-semibold px-3 py-1 rounded-full">AWS</span>
+                        <span class="bg-emerald-500 text-gray-950 text-sm font-semibold px-3 py-1 rounded-full">Terraform</span>
+                        <span class="bg-emerald-500 text-gray-950 text-sm font-semibold px-3 py-1 rounded-full">Lambda</span>
+                        <span class="bg-emerald-500 text-gray-950 text-sm font-semibold px-3 py-1 rounded-full">API Gateway</span>
+                    </div>
+                    <p class="text-gray-300 leading-relaxed">
+                        *Key Activities:*
+                        <ul class="list-disc list-inside mt-2 space-y-1">
+                            <li>Designed and provisioned the entire AWS infrastructure using Terraform.</li>
+                            <li>Utilized AWS Lambda to handle chatbot logic, ensuring a serverless and scalable backend.</li>
+                            <li>Configured Amazon API Gateway to create a REST API endpoint for the chatbot.</li>
+                            <li>Managed security and access control with AWS IAM roles.</li>
+                        </ul>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-20">
+            <h2 class="text-4xl font-bold text-center mb-8 text-gray-100">Get In Touch</h2>
+            <p class="text-center text-lg text-gray-400 max-w-xl mx-auto mb-12">
+                I'm currently seeking my first full-time role and would love to connect! Feel free to reach out to me.
+            </p>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-8">
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg text-center border border-gray-700">
+                    <i data-lucide="mail" size="48" class="text-emerald-400 mx-auto mb-4"></i>
+                    <p class="text-xl font-semibold text-gray-100">Email</p>
+                    <a href="hasanyehya212@gmail.com" class="block mt-2 text-emerald-400 hover:underline transition-all duration-300">hasanyehya212@gmail.com</a>
+                </div>
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg text-center border border-gray-700">
+                    <i data-lucide="github" size="48" class="text-emerald-400 mx-auto mb-4"></i>
+                    <p class="text-xl font-semibold text-gray-100">GitHub</p>
+                    <a href="https://github.com/Sparrowhasan8" target="_blank" rel="noopener noreferrer" class="block mt-2 text-emerald-400 hover:underline transition-all duration-300">sparrowhasan8</a>
+                </div>
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg text-center border border-gray-700">
+                    <i data-lucide="linkedin" size="48" class="text-emerald-400 mx-auto mb-4"></i>
+                    <p class="text-xl font-semibold text-gray-100">LinkedIn</p>
+                    <a href="https://www.linkedin.com/in/abul-hasan-147768362?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer" class="block mt-2 text-emerald-400 hover:underline transition-all duration-300">Abul hasan</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 py-8 text-center text-gray-400">
+        <p>&copy; 2024 Your Name. All rights reserved.</p>
+    </footer>
+
+    <script>
+      lucide.createIcons();
+    </script>
+</body>
+</html>
